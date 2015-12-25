@@ -1,0 +1,35 @@
+# EWItool #
+
+> _EWI (n.) - An acronym for Electric Wind Instrument_
+
+> _tool (n.) - A device that enables the accomplishment of a task not otherwise possible._
+
+EWItool is an open source controller for the popular Akai **EWI4000s** wind synthesizer.  EWItool includes a fully graphical sound (patch) editor and patch library management.  From version 0.4 onwards there is access to an online patch repository for sharing patches with others.  For details please see [EWIPatchExchange](EWIPatchExchange.md) .
+
+EWItool has been developed by [Steve Merrony](http://www.stephenmerrony.co.uk:8080/).  It is currently being redeveloped
+in Java based on lessons learnt from the original C++/Qt version.
+
+If you download EWItool, **please** provide us with feedback preferably by joining our [Google Group](http://groups.google.com/group/EWItool-Users).
+
+## Screenshot ##
+
+
+## Features ##
+
+  * Integrated access to an online EWI Patch Exchange
+  * More control over patches than the 'other' editors!
+  * Load all patches from EWI
+  * Real-time graphical patch editing
+  * Patch processing (randomise, make dry, remove noise, merge two patches, etc.)
+  * Patch renaming etc.
+  * Patch Set printing
+  * Persistent scratchpad for saving work-in-progress
+  * Creation of new patch libraries
+  * Import ".bnk" and ".sqs" files
+  * Export and import single-patch .syx files
+  * Natively works with ".syx" files
+
+## Platforms ##
+
+The new version of EWItool is written in Java (v.8) using no proprietary extensions or third-party libraries.  It should run on all desktop platforms that support at least version 8 of Java including most versions of Windows, Mac OS X and GNU/Linux.
+
