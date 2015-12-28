@@ -3,6 +3,8 @@ These are just some random things I have come across whilst redeveloping EWItool
 ## Java Issues 
 ### MIDI Events
 It turns out that, despite the fact that the javax.sound.midi api provides **only** an event-driven interface (you cannot simply wait/pend on a MIDI message arriving), there is in fact an _implicit MIDI-Listener thread_ created by the JVM (at least on Windows 10 with Java 8u66).  This has consequences:  I started out making quite heavy use of java Observables, but changes fired by the MIDI event handler turned out to be in a different thread - this mean they could not make changes to the JavaFX GUI (which lives on its own thread).  I cannot find any reference to the MIDI listener thread in the Oracle documentation; I suppose it did not matter so much with Swing, but it does with JavaFX.
+### Java SysEx Messages
+Java supplies the start-of-SysEx (0xf0) byte automatically - so it must not be in the message to send to the device.  However, the end-of-SysEx (0xf7) is not supplied automatically - it must be the last byte of the message byte array.
 
 ## EWI Issues
 ### Patch Numbering (Double-check this!)
