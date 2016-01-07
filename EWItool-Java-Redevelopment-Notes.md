@@ -19,5 +19,34 @@ as patch #0 to the operator.
          98              97
          99              98
 
+## Progress
+This is just a rough tracker to remind me how much is left to do...
+
+Last Update: Jan 7, 2016
+
+**Issues:**
+* Stability of MIDI I/O
+
+**Done:**
+* MIDI Ports Settings
+* Fetch All Patches (from EWI)
+* ScratchPad (Load, Clear, Delete, Rename, Hex view)
+* Patch Set Library (Load, Copy to ScratchPad)
+* EPX (Settings, Query, Copy to ScratchPad)
+* Current Patch Set (Load, Edit, Copy to ScratchPad, Replace from ScratchPad, Rename)
+* Patch Editor (Live editing, change patch, Revert, Copy to ScratchPad)
+
+**To Be Done:**
+* Restart of MIDI (after port settings change)
+* Tell user if MIDI ports busy at startup
+* Status Bar and running status
+* ScratchPad (Exchange, Export)
+* Patch Set Library (Import, Load into EWI, Delete)
+* EPX (Delete)
+* Current Patch Set (commiting changes to EWI, Save to Library)
+* Patch Editor (Store, 'Processing' Menu[Generate Default/Random,Process, Merge)
+* Key Patches
+* Import of SoundBanks (.bnk) and Collections (.sqs)
+* Printing (only Current Patch Set?)
 
 
