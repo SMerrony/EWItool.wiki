@@ -35,6 +35,7 @@ Last Updated: Jan 7, 2016
 * EPX (Settings, Query, Copy to ScratchPad)
 * Current Patch Set (Load, Edit, Copy to ScratchPad, Replace from ScratchPad, Rename)
 * Patch Editor (Live editing, change patch, Revert, Copy to ScratchPad)
+* Help/About menu items
 
 **To Be Done:**
 * Restart of MIDI (after port settings change)
@@ -48,7 +49,6 @@ Last Updated: Jan 7, 2016
 * Key Patches
 * Import of SoundBanks (.bnk) and Collections (.sqs)
 * Printing (only Current Patch Set?)
-* Help/About menu items
 * Packaging
 
 
