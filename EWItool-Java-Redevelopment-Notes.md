@@ -25,7 +25,7 @@ This is just a rough tracker to remind me how much is left to do to get the new 
 Last Updated: Jan 7, 2016
 
 **Issues:**
-* Stability of MIDI I/O
+* Stability of MIDI I/O: possible corruption of patch edit message sent to EWI.
 
 **Done:**
 * MIDI Ports Settings
