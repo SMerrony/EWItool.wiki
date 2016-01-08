@@ -25,11 +25,12 @@ This is just a rough tracker to remind me how much is left to do to get the new 
 Last Updated: Jan 7, 2016
 
 **Issues:**
-* Stability of MIDI I/O: possible corruption of patch edit message sent to EWI.
+* Stability of MIDI I/O: possible corruption of patch edit message sent to EWI.  Possibly fixed by reintroducing 250ms wait after SysEx send.
 
 **Done:**
 * MIDI Ports Settings
 * Fetch All Patches (from EWI)
+* Status Bar and running status
 * ScratchPad (Load, Clear, Delete, Rename, Hex view)
 * Patch Set Library (Load, Copy to ScratchPad)
 * EPX (Settings, Query, Copy to ScratchPad)
@@ -40,14 +41,12 @@ Last Updated: Jan 7, 2016
 **To Be Done:**
 * Restart of MIDI (after port settings change)
 * Tell user if MIDI ports busy at startup
-* Status Bar and running status
 * ScratchPad (Exchange, Export)
-* Patch Set Library (Import, Load into EWI, Delete)
+* Patch Set Library (Import .bnk and .sqs, Load into EWI, Delete)
 * EPX (Delete)
 * Current Patch Set (commiting changes to EWI, Save to Library)
 * Patch Editor (Store, 'Processing' Menu[Generate Default/Random,Process, Merge)
 * Key Patches
-* Import of SoundBanks (.bnk) and Collections (.sqs)
 * Printing (only Current Patch Set?)
 * Packaging
 
