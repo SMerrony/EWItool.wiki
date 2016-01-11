@@ -4,10 +4,9 @@
 
 > _tool (n.) - A device that enables the accomplishment of a task not otherwise possible._
 
-EWItool is an open source controller for the popular Akai **EWI4000s** wind synthesizer.  EWItool includes a fully graphical sound (patch) editor and patch library management.  From version 0.4 onwards there is access to an online patch repository for sharing patches with others.  For details please see [EWIPatchExchange](EWIPatchExchange.md) .
+EWItool is an open source controller for the popular Akai **EWI4000s** wind synthesizer.  EWItool includes a fully graphical sound (patch) editor and patch library management.  Since version 0.4 there has been access to an online patch exchange for sharing patches with others.  For details please see [EWIPatchExchange](EWIPatchExchange.md) .
 
-EWItool has been developed by [Steve Merrony](http://www.stephenmerrony.co.uk:8080/).  It is currently being redeveloped
-in Java based on lessons learnt from the original C++/Qt version.
+EWItool has been developed by [Steve Merrony](http://www.stephenmerrony.co.uk:8080/).  It is currently being totally redeveloped in Java based on lessons learnt from the original C++/Qt version.
 
 If you download EWItool, **please** provide us with feedback preferably by joining our [Google Group](http://groups.google.com/group/EWItool-Users).
 
