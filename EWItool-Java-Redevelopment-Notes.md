@@ -22,7 +22,7 @@ as patch #0 to the operator.
 ## Progress
 This is just a rough tracker to remind me how much is left to do to get the new version roughly on a par with the last-released Qt version (0.7b3)...
 
-Last Updated: Jan 11, 2016
+Last Updated: Jan 13, 2016
 
 **Issues:**
 * Stability of MIDI I/O: possible corruption of patch edit message sent to EWI.  Possibly fixed by reintroducing 250ms wait after SysEx send and, importantly, blocking sending of CCs as patch selection is changed.
@@ -33,7 +33,7 @@ Last Updated: Jan 11, 2016
 * Status Bar and running status
 * ScratchPad (Load, Clear, Delete, Rename, Hex view)
 * Patch Set Library (Load, Copy to ScratchPad)
-* EPX (Settings, Query, Copy to ScratchPad)
+* EPX (Settings, Query, Delete (own patch!), Copy to ScratchPad)
 * Current Patch Set (Load, Edit, Copy to ScratchPad, Replace from ScratchPad, Rename, Save to Library)
 * Patch Editor (Live editing, change patch, Store to EWI, Revert, Copy to ScratchPad)
 * Help/About menu items
@@ -43,7 +43,6 @@ Last Updated: Jan 11, 2016
 * Tell user if MIDI ports busy at startup
 * ScratchPad (Exchange, Export)
 * Patch Set Library (Import .bnk and .sqs, Load into EWI, Delete)
-* EPX (Delete)
 * Current Patch Set (commiting changes to EWI)
 * Patch Editor ('Processing' Menu[Generate Default/Random,Process, Merge)
 * Key Patches
