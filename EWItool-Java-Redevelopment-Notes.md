@@ -43,7 +43,6 @@ Last Updated: Jan 13, 2016
 * Tell user if MIDI ports busy at startup
 * ScratchPad (Exchange, Export)
 * Patch Set Library (Import .bnk and .sqs, Load into EWI, Delete)
-* Current Patch Set (commiting changes to EWI)
 * Patch Editor ('Processing' Menu[Generate Default/Random,Process, Merge)
 * Key Patches
 * Packaging
