@@ -40,7 +40,6 @@ Last Updated: Jan 14, 2016
 
 **To Be Done:**
 * Restart of MIDI (after port settings change)
-* Tell user if MIDI ports busy at startup
 * ScratchPad (Exchange, Export)
 * Patch Set Library (Import .bnk and .sqs, Load into EWI, Delete)
 * Patch Editor ('Processing' Menu[Generate Default/Random,Process, Merge)
