@@ -32,7 +32,7 @@ Last Updated: Jan 16, 2016
 * Fetch All Patches (from EWI)
 * Status Bar and running status
 * ScratchPad (Load, Clear, Delete, Rename, Hex view)
-* Patch Set Library (Load, Copy to ScratchPad)
+* Patch Set Library (Load, Load into EWI, Copy to ScratchPad)
 * EPX (Settings, Query, Delete (own patch!), Copy to ScratchPad)
 * Current Patch Set (Load, Edit, Copy to ScratchPad, Replace from ScratchPad and Save to EWI, Rename and Save to EWI, Save to Library, Print)
 * Patch Editor (Live editing, change patch, Store to EWI, Revert, Copy to ScratchPad, 'Processing' Menu: Generate Default/Random,Process)
@@ -41,7 +41,7 @@ Last Updated: Jan 16, 2016
 **To Be Done:**
 * Restart of MIDI (after port settings change)
 * ScratchPad (Exchange, Export)
-* Patch Set Library (Import .bnk and .sqs, Load into EWI, Delete)
+* Patch Set Library (Import .bnk and .sqs, Delete)
 * Patch Editor -'Processing' Menu: Merge
 * Key Patches
 * Packaging
