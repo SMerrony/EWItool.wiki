@@ -22,13 +22,14 @@ as patch #0 to the operator.
 ## Progress
 This is just a rough tracker to remind me how much is left to do to get the new version roughly on a par with the last-released Qt version (0.7b3)...
 
-Last Updated: Jan 16, 2016
+Last Updated: Jan 17, 2016
 
 **Issues:**
 * ~~Stability of MIDI I/O: possible corruption of patch edit message sent to EWI.  Possibly fixed by reintroducing 250ms wait after SysEx send and, importantly, blocking sending of CCs as patch selection is changed.~~
 
 **Done:**
 * MIDI Ports Settings
+* Restart of MIDI (after port settings change)
 * Fetch All Patches (from EWI)
 * Status Bar and running status
 * ScratchPad (Load, Clear, Delete, Rename, Hex view)
@@ -39,7 +40,6 @@ Last Updated: Jan 16, 2016
 * Help/About menu items
 
 **To Be Done:**
-* Restart of MIDI (after port settings change)
 * ScratchPad (Exchange, Export)
 * Patch Set Library (Import .bnk and .sqs, Delete)
 * Patch Editor -'Processing' Menu: Merge
