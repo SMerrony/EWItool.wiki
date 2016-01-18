@@ -18,21 +18,20 @@ as patch #0 to the operator.
                 ...
          98              97
          99              98
+### Stability of MIDI I/O
+The EWI4000s seems to need 'time to recover' after receiving a CC or SysEx that changes its internal data. Fixed by reintroducing 250ms wait after SysEx send and, importantly, blocking sending of CCs as patch selection is changed.
 
 ## Progress
 This is just a rough tracker to remind me how much is left to do to get the new version roughly on a par with the last-released Qt version (0.7b3)...
 
-Last Updated: Jan 17, 2016
-
-**Issues:**
-* ~~Stability of MIDI I/O: possible corruption of patch edit message sent to EWI.  Possibly fixed by reintroducing 250ms wait after SysEx send and, importantly, blocking sending of CCs as patch selection is changed.~~
+Last Updated: Jan 18, 2016
 
 **Done:**
 * MIDI Ports Settings
 * Restart of MIDI (after port settings change)
 * Fetch All Patches (from EWI)
 * Status Bar and running status
-* ScratchPad (Load, Clear, Delete, Rename, Hex view)
+* ScratchPad (Load, Clear, Delete, Contribite to EPX, Rename, Hex view)
 * Patch Set Library (Load, Load into EWI, Copy to ScratchPad)
 * EPX (Settings, Query, Delete (own patch!), Copy to ScratchPad)
 * Current Patch Set (Load, Edit, Copy to ScratchPad, Replace from ScratchPad and Save to EWI, Rename and Save to EWI, Save to Library, Print)
@@ -40,7 +39,7 @@ Last Updated: Jan 17, 2016
 * Help/About menu items
 
 **To Be Done:**
-* ScratchPad (Exchange, Export)
+* ScratchPad (Export)
 * Patch Set Library (Import .bnk and .sqs, Delete)
 * Patch Editor -'Processing' Menu: Merge
 * Key Patches
