@@ -41,6 +41,8 @@ Last Updated: Jan 20, 2016
 **To Be Done:**
 * Patch Editor -'Processing' Menu: Merge
 * Key Patches
-* Packaging
+* Sort out documentation (pull wiki across from old site and update)
+* Turn off debug messages (after initial testing)
+* Packaging (after initial testing)
 
 
