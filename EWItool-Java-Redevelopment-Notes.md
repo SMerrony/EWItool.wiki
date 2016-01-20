@@ -24,14 +24,14 @@ The EWI4000s seems to need 'time to recover' after receiving a CC or SysEx that 
 ## Progress
 This is just a rough tracker to remind me how much is left to do to get the new version roughly on a par with the last-released Qt version (0.7b3)...
 
-Last Updated: Jan 18, 2016
+Last Updated: Jan 20, 2016
 
 **Done:**
 * MIDI Ports Settings
 * Restart of MIDI (after port settings change)
 * Fetch All Patches (from EWI)
 * Status Bar and running status
-* ScratchPad (Load, Clear, Delete, Contribite to EPX, Rename, Export, Hex view)
+* ScratchPad (Load, Clear, Delete, Contribite to EPX, Rename, (Import .bnk and .sqs, Export, Hex view)
 * Patch Set Library (Load, Load into EWI, Copy to ScratchPad, Delete)
 * EPX (Settings, Query, Delete (own patch!), Copy to ScratchPad)
 * Current Patch Set (Load, Edit, Copy to ScratchPad, Replace from ScratchPad and Save to EWI, Rename and Save to EWI, Save to Library, Print)
@@ -39,7 +39,6 @@ Last Updated: Jan 18, 2016
 * Help/About menu items
 
 **To Be Done:**
-* Patch Set Library (Import .bnk and .sqs)
 * Patch Editor -'Processing' Menu: Merge
 * Key Patches
 * Packaging
