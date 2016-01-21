@@ -24,7 +24,7 @@ The EWI4000s seems to need 'time to recover' after receiving a CC or SysEx that 
 ## Progress
 This is just a rough tracker to remind me how much is left to do to get the new version roughly on a par with the last-released Qt version (0.7b3)...
 
-Last Updated: Jan 20, 2016
+Last Updated: Jan 21, 2016
 
 **Done:**
 * MIDI Ports Settings
@@ -36,11 +36,11 @@ Last Updated: Jan 20, 2016
 * EPX (Settings, Query, Delete (own patch!), Copy to ScratchPad)
 * Current Patch Set (Load, Edit, Copy to ScratchPad, Replace from ScratchPad and Save to EWI, Rename and Save to EWI, Save to Library, Print)
 * Patch Editor (Live editing, change patch, Store to EWI, Revert, Copy to ScratchPad, 'Processing' Menu: Generate Default/Random,Process)
+* Key Patches - Arghh!!! Wasted time on this: had forgotten that the 2.4 firmware goes bonkers if you try to set Key Patches (QuickPCs) via MIDI...
 * Help/About menu items
 
 **To Be Done:**
 * Patch Editor -'Processing' Menu: Merge
-* Key Patches
 * Sort out documentation (pull wiki across from old site and update)
 * Turn off debug messages (after initial testing)
 * Packaging (after initial testing)
