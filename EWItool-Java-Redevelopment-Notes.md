@@ -20,11 +20,13 @@ as patch #0 to the operator.
          99              98
 ### Stability of MIDI I/O
 The EWI4000s seems to need 'time to recover' after receiving a CC or SysEx that significantly changes its internal data. Fixed by reintroducing 250ms wait after SysEx send of patch and, importantly, blocking sending of CCs as patch selection is changed.
+### Bug in 2.4 Firmware
+Sending Key Patches (QuickPCs) en-bloc via MIDI causes the EWI4000s to go crazy.  (Reading is fine.)
 
 ## Progress
 This is just a rough tracker to remind me how much is left to do to get the new version roughly on a par with the last-released Qt version (0.7b3)...
 
-Last Updated: Jan 21, 2016
+Last Updated: Jan 22, 2016
 
 **Done:**
 * MIDI Ports Settings
@@ -35,12 +37,11 @@ Last Updated: Jan 21, 2016
 * Patch Set Library (Load, Load into EWI, Copy to ScratchPad, Delete)
 * EPX (Settings, Query, Delete (own patch!), Copy to ScratchPad)
 * Current Patch Set (Load, Edit, Copy to ScratchPad, Replace from ScratchPad and Save to EWI, Rename and Save to EWI, Save to Library, Print)
-* Patch Editor (Live editing, change patch, Store to EWI, Revert, Copy to ScratchPad, 'Processing' Menu: Generate Default/Random,Process)
+* Patch Editor (Live editing, change patch, Store to EWI, Revert, Copy to ScratchPad, Generate submenu: Default Patch, Random Patch; Process submenu: Make Dry, Remove Noise, Randomise, Merge Patches)
 * Key Patches - Arghh!!! Wasted time on this: had forgotten that the 2.4 firmware goes bonkers if you try to set Key Patches (QuickPCs) via MIDI...
 * Help/About menu items
 
 **To Be Done:**
-* Patch Editor -'Processing' Menu: Merge
 * Sort out documentation (pull wiki across from old site and update)
 * Turn off debug messages (after initial testing)
 * Packaging (after initial testing)
