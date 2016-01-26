@@ -6,7 +6,9 @@ Normally you will start EWItool by simply clicking on its icon on the desktop, o
 
 ## Prerequisites ##
 The only prerequisite for EWItool (version 2 and up) is that you have an up-to-date version of Java installed - plus an EWI4000s and a MIDI interface of course.  If you are unsure whether you have Java installed you can quickly check as follows...
+
 1. Open a Command Prompt (Windows), Terminal (Mac), or Shell/Terminal (Linux) window
+
 2. Type `java -version` and hit enter/return.  You should see something like this:
 <pre>
 C:\Users\steve\Desktop>java -version
@@ -14,7 +16,8 @@ java version "1.8.0_66"
 Java(TM) SE Runtime Environment (build 1.8.0_66-b18)
 Java HotSpot(TM) 64-Bit Server VM (build 25.66-b18, mixed mode)
 </pre>
-3. You will need a minimum of version 1.8.0 to run EWItool successfully.
+
+3. You will need a minimum of version 1.8.0 Update 60 i.e. "1.8.0_60" to run EWItool successfully.
 
 ## Testing, Gathering Bug Information ##
 If you are helping to test a new version of EWItool, or reporting an issue, you should not start the program in the normal manner but rather from a command prompt or terminal window.
