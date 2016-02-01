@@ -97,15 +97,15 @@ Cancel all edits and go back to the patch as it was when loaded from the EWI.
 Put the current (edited) patch onto the Scratchpad.
   * Generate
 Make a new sound...
-    * Default Patch - a very simple tone
-    * Random Patch - a very random sound.  (Some sounds may not be playable or make any audible sound.)
+     * Default Patch - a very simple tone
+     * Random Patch - a very random sound.  (Some sounds may not be playable or make any audible sound.)
   * Process
 Apply operations to the current patch...
-    * Make Dry - remove all chorus, delay and reverb
-    * Maximise Volume - increase the output level of the patch as far as possible maintaining the relative amplitudes within the patch
-    * Remove Noise - remove all white noise
-    * Randomise by 10% - randomly adjust most parameters by up to 10%
-    * Merge With... - mix the current patch 50:50 with another patch you select from the EWI Patch Set
+     * Make Dry - remove all chorus, delay and reverb
+     * Maximise Volume - increase the output level of the patch as far as possible maintaining the relative amplitudes within the patch
+     * Remove Noise - remove all white noise
+     * Randomise by 10% - randomly adjust most parameters by up to 10%
+     * Merge With... - mix the current patch 50:50 with another patch you select from the EWI Patch Set
 * Help
   * Online Help
 Choosing this item will cause your computer to try to load **this** help page in your default web browser.
