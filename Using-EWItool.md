@@ -5,7 +5,7 @@ This page describes basic use of the EWItool.  Detailed patch editing might get 
 Normally you will start EWItool by simply clicking on its icon on the desktop, or selecting it from your desktop menu.
 
 ## Prerequisites ##
-The only prerequisite for EWItool (version 2 and up) is that you have an up-to-date version of Java installed - plus an EWI4000s and a MIDI interface of course.  If you are unsure whether you have Java installed you can quickly check as follows...
+To run EWItool (version 2 and up) you must have an up-to-date version of Java installed - plus an EWI4000s and a MIDI interface of course.  If you are unsure whether you have Java installed you can quickly check as follows...
 
 1. Open a Command Prompt (Windows), Terminal (Mac), or Shell/Terminal (Linux) window
 
@@ -19,23 +19,20 @@ Java HotSpot(TM) 64-Bit Server VM (build 25.66-b18, mixed mode)
 
 3. You will need a minimum of version 1.8.0 Update 60 i.e. "1.8.0_60" to run EWItool successfully.
 
+4. Macintosh OS X users only: due to a bug in Java you must install at least version 0.4 of the CoreMidi4J library before attempting to use EWItool.  See https://github.com/DerekCook/CoreMidi4J and click on the releases link for the download and simple instructions.
+
 ## Testing, Gathering Bug Information ##
 If you are helping to test a new version of EWItool, or reporting an issue, you should not start the program in the normal manner but rather from a command prompt or terminal window.
 Once you have the window open you must ensure you are in the same directory as the jar file and enter a command like this: `java -jar EWItool_x_y.jar` where x and y are major and minor version numbers.  Testers should see something like this in the window...
 <pre>
-C:\Users\steve\Desktop>java  -jar EWItool_1_91.jar
-DEBUG - JVM Spec. 1.8 detected
+DEBUG - EWItool version: 1.94
+DEBUG - JVM Spec. 1.8 detected.  JRE version: 1.8.0_66
 Debug - IN Port: MIDISPORT 4x4 In A
 Debug - OUT Port: MIDISPORT 4x4 Out A
-DEBUG - MidiHandler requesting Device ID
-DBEUG - MidiSender thread got SysEx to send.  Length: 6
-DEBUG - MidiSender: No pause after SysEx
-DEBUG - MidiReceiver got correct EWI4000s Device ID
-DEBUG - MidiHandler found EWI4000s
 DEBUG - EPX: Got response 200 for connection test
 DEBUG - EPX: Got response 200 for valid user test
 DEBUG - EPX: Got response 200 for dropdownData request
-DEBUG - Scratchpad: bytes read: 1648                        
+DEBUG - Scratchpad: bytes read: 2060                      
 </pre>
 
 ## First Run ##
