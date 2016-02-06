@@ -11,12 +11,13 @@ EWItool has been developed by [Steve Merrony](http://www.stephenmerrony.co.uk:80
 If you download EWItool, **please** provide us with feedback preferably by joining our [Google Group](http://groups.google.com/group/EWItool-Users).
 
 ## Screenshot ##
-
+![EWItool Patch Editor screenshot](https://cloud.githubusercontent.com/assets/10760350/12866945/9427ee2e-ccd7-11e5-8625-dc580a5f905a.png)
 
 ## Features ##
 
   * Integrated access to an online EWI Patch Exchange
   * More control over patches than the 'other' editors!
+  * Runs on Windows, Mac OS X and GNU/Linux
   * Load all patches from EWI
   * Real-time graphical patch editing
   * Patch processing (randomise, make dry, remove noise, merge two patches, etc.)
