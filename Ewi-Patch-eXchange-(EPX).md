@@ -6,6 +6,9 @@ The EWI Patch Exchange (EPX) is an online patch repository which users of EWItoo
 
 EPX is provided freely on a best-endeavours basis - there are no guarantees!  Please join our [Google Group](http://groups.google.co.uk/group/ewitool-users?hl=en) if you are going to use EPX (we might require this at some point in the future).  We will try to notify any planned downtime in advance on the Google Group.  DO NOT publicly share any commercial patches on the EPX or ask other people to do this.  Do not share your userid and password with others.  Failure to behave reasonably will result in your EPX account being deleted.
 
+# Screenshot #
+![EWItool - EWI Patch eXchange screenshot](https://cloud.githubusercontent.com/assets/10760350/12866944/8afba5b6-ccd7-11e5-90b7-d09a05fe3dc7.png)
+
 # Getting Access #
 
 To access EPX you will need a userid, password and the server address.
@@ -23,8 +26,6 @@ After you have set up the EPX info as described above EWItool will try to access
 ## Querying EPX ##
 
 From the *EWI Patch eXchange* tab you can query the EPX database.  Hopefully the Query form is self-explanatory.  Tags are keywords that a contributor can assign to a patch when it is submitted.
-
-![http://stephenmerrony.co.uk/public/EWItool/PatchExchangeTab.png](http://stephenmerrony.co.uk/public/EWItool/PatchExchangeTab.png)
 
 Once you run the query, the results should appear in the middle section.  The format of the results is ``<patch name> - <origin>`.  Click on any of the results to see the full details on the right-hand of the page.
 
