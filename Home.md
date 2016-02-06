@@ -1,5 +1,5 @@
-https://cloud.githubusercontent.com/assets/10760350/12866128/347a22e8-ccba-11e5-913c-3fba347fd5f7.png # EWItool #
-
+# EWItool #
+![Logo](https://cloud.githubusercontent.com/assets/10760350/12866128/347a22e8-ccba-11e5-913c-3fba347fd5f7.png )
 > _EWI (n.) - An acronym for Electric Wind Instrument_
 
 > _tool (n.) - A device that enables the accomplishment of a task not otherwise possible._
