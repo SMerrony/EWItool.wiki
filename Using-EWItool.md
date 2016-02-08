@@ -2,10 +2,10 @@ This page describes basic use of the EWItool.  Detailed patch editing might get 
 
 
 # Start EWItool #
-Normally you will start EWItool by simply clicking on its icon on the desktop, or selecting it from your desktop menu.  Beta releases should be run by clicking on the jar file you downloaded or by typing `java -jar EWItool_x.y` (where x.y is the version number) in the same place you have saved the jar file.
+Normally you will start EWItool by simply clicking on its icon on the desktop, or selecting it from your desktop menu.  Test releases should be run by clicking on the jar file you downloaded or by typing `java -jar EWItool_x.y` (where x.y is the version number) in the same place you have saved the jar file.
 
 ## Prerequisites ##
-To run EWItool (version 2 and up) you must have an up-to-date version of Java installed - plus an EWI4000s and a MIDI interface of course.  If you are unsure whether you have Java installed you can quickly check as follows...
+To run EWItool (version 2 and up) you must have an up-to-date version of Java (JRE) installed - plus an EWI4000s and a MIDI interface of course.  If you are unsure whether you have Java installed you can quickly check as follows...
 
 1. Open a Command Prompt (Windows), Terminal (Mac), or Shell/Terminal (Linux) window
 
@@ -82,32 +82,22 @@ Once you have built up a new set of patches on the **Current Patch Set** tab you
 # Menu Items #
 * File
 * MIDI 
-  * Ports
-This shows a panel where you can specify the MIDI ports to which your EWI4000s is connected.  You must specify (and connect) both an In and Out port.
+  * Ports - This shows a panel where you can specify the MIDI ports to which your EWI4000s is connected.  You must specify (and connect) both an In and Out port.
 * EWI
-  * Fetch All Patches
-This connects to the EWI and copies all the patches from the instrument into EWItool.
-* Patch
-This menu is only available when you have a patch loaded into the EWI for editing.
-  * Store to EWI
-This will save the current (edited) patch into the EWI and into the EWI Patch Set.  It doesn't get written to disk unless you export it, put it on the Scratchpad, or save the entire EWI Patch Set.
-  * Revert Edits
-Cancel all edits and go back to the patch as it was when loaded from the EWI.
-  * Copy To Scratchpad
-Put the current (edited) patch onto the Scratchpad.
-  * Generate
-Make a new sound...
+  * Fetch All Patches - This connects to the EWI and copies all the patches from the instrument into EWItool.
+* Patch - This menu is only available when you have a patch loaded into the EWI for editing.
+  * Store to EWI - This will save the current (edited) patch into the EWI and into the EWI Patch Set.  It doesn't get written to disk unless you export it, put it on the Scratchpad, or save the entire EWI Patch Set.
+  * Revert Edits - Cancel all edits and go back to the patch as it was when loaded from the EWI.
+  * Copy To Scratchpad - Put the current (edited) patch onto the Scratchpad.
+  * Generate - Make a new sound...
      * Default Patch - a very simple tone
      * Random Patch - a very random sound.  (Some sounds may not be playable or make any audible sound.)
-  * Process
-Apply operations to the current patch...
+  * Process - Apply operations to the current patch...
      * Make Dry - remove all chorus, delay and reverb
      * Maximise Volume - increase the output level of the patch as far as possible maintaining the relative amplitudes within the patch
      * Remove Noise - remove all white noise
      * Randomise by 10% - randomly adjust most parameters by up to 10%
      * Merge With... - mix the current patch 50:50 with another patch you select from the EWI Patch Set
 * Help
-  * Online Help
-Choosing this item will cause your computer to try to load **this** help page in your default web browser.
-  * About EWItool
-Here you will find the exact version number of the application - be sure to include this information in any issue reports.
+  * Online Help - Choosing this item will cause your computer to try to load **this** help page in your default web browser.
+  * About EWItool - Here you will find the exact version number of the application - be sure to include this information in any issue reports.
