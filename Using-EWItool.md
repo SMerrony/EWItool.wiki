@@ -65,7 +65,7 @@ This represents the entire contents of your EWI.  Because it lives in the EWI th
 
 Generally, the first thing you will do is go to the **EWI** menu and select **Fetch All Patches**.  EWItool will attempt to load all patches from your EWI and you should see a progress indicator to show how things are going.  On the author's system it takes about 11 seconds - this is mainly limited by the standard MIDI bandwidth so your transfer should take about the same time.
 
-Now the EWI Patch Set is loaded EWItool will automatically switch to the **Current Patch Set** tab, click on the patch you are going to work on and choose **Edit** from the pop-up menu.  At this point EWItool loads the patch into the EWI's (transient) edit buffer and switches to the the **Current Patch** tab.  The **Patch** menu is now enabled.
+Now the EWI Patch Set is loaded EWItool will automatically switch to the **Current Patch Set** tab, click on the patch you are going to work on and choose **Edit** from the pop-up menu.  At this point EWItool loads the patch into the EWI's (transient) edit buffer and switches to the the **Current Patch Set** tab.  The **Patch** menu is now enabled.  You can drag and drop the patch buttons on the **Current Patch Set** tab to reorder them (currently only swapping position is possible).
 
 Changes you make on the editor will now be sent to the EWI as you make them, and most take immediate effect - some will require you to retrigger (i.e. tongue) a note.
 
