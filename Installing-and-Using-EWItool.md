@@ -1,8 +1,6 @@
 This page describes basic use of the EWItool.  Detailed patch editing might get discussed on another page at some point...  You should probably also take a quick look at [KeyDifferences](KeyDifferences.md) to see how EWItool differs from other patch editors.
 
 
-# Start EWItool #
-Normally you will start EWItool by simply clicking on its icon on the desktop, or selecting it from your desktop menu.  Test releases should be run by clicking on the jar file you downloaded or by typing `java -jar EWItool_x.y` (where x.y is the version number) in the same place you have saved the jar file.
 
 ## Prerequisites ##
 To run EWItool (version 2 and up) you must have an up-to-date version of Java (JRE) installed - plus an EWI4000s and a MIDI interface of course.  If you are unsure whether you have Java installed you can quickly check as follows...
@@ -21,6 +19,9 @@ Java HotSpot(TM) 64-Bit Server VM (build 25.66-b18, mixed mode)
 
 4. Macintosh OS X users only: due to a bug in Java you must install at least version 0.4 of the CoreMidi4J library before attempting to use EWItool.  See https://github.com/DerekCook/CoreMidi4J and click on the releases link for the download and simple instructions.
 
+## Download EWItool ##
+The latest version may be downloaded from https://github.com/SMerrony/EWItool/releases
+
 ## Testing, Gathering Bug Information ##
 If you are helping to test a new version of EWItool, or reporting an issue, you should not start the program in the normal manner but rather from a command prompt or terminal window.
 Once you have the window open you must ensure you are in the same directory as the jar file and enter a command like this: `java -jar EWItool_x_y.jar` where x and y are major and minor version numbers.  Testers should see something like this in the window...
@@ -34,6 +35,9 @@ DEBUG - EPX: Got response 200 for valid user test
 DEBUG - EPX: Got response 200 for dropdownData request
 DEBUG - Scratchpad: bytes read: 2060                      
 </pre>
+
+## Start EWItool ##
+Normally you will start EWItool by simply clicking on its icon on the desktop, or selecting it from your desktop menu.  Test releases should be run by clicking on the jar file you downloaded or by typing `java -jar EWItool_x.y` (where x.y is the version number) in the same place you have saved the jar file.
 
 ## First Run ##
 
