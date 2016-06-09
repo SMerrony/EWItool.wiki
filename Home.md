@@ -6,7 +6,7 @@
 
 EWItool is an open source controller for the popular Akai **EWI4000s** wind synthesizer.  EWItool includes a fully graphical sound (patch) editor and patch library management.  Since version 0.4 there has been access to an online patch exchange for sharing patches with others.  For details please see [EWIPatchExchange](EWIPatchExchange.md) .
 
-EWItool has been developed by [Steve Merrony](http://www.stephenmerrony.co.uk:8080/).  It is currently being totally redeveloped in Java based on lessons learnt from the original C++/Qt version.
+EWItool has been developed by [Steve Merrony](http://www.stephenmerrony.co.uk:8080/).  It has been totally redeveloped in Java based on lessons learnt from the original C++/Qt version and now runs on Windows, OS X and GNU/Linux.
 
 If you download EWItool, **please** provide us with feedback preferably by joining our [Google Group](http://groups.google.com/group/EWItool-Users).
 
