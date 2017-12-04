@@ -17,7 +17,9 @@ Java HotSpot(TM) 64-Bit Server VM (build 25.66-b18, mixed mode)
 
 3. You will need a minimum of version 1.8.0 Update 60 i.e. "1.8.0_60" to run EWItool successfully.
 
-4. Macintosh OS X users only: due to a bug in Java you must install at least version 0.4 of the CoreMidi4J library before attempting to use EWItool.  See https://github.com/DerekCook/CoreMidi4J and click on the releases link for the download and simple instructions.
+4. If you are using OpenJDK version 8 then you will need to ensure that the optional OpenJFX package is also installed
+
+5. Macintosh OS X users only: due to a long-standing bug in Java on the Mac you must install at least version 0.4 of the CoreMidi4J library before attempting to use EWItool.  See https://github.com/DerekCook/CoreMidi4J and click on the releases link for the download and simple instructions.
 
 ## Download EWItool ##
 The latest version may be downloaded from https://github.com/SMerrony/EWItool/releases
