@@ -1,6 +1,6 @@
 From version 2.1 onwards you can override the look and feel of most of the visual elements in EWItool by writing your own CSS.
 
-If a file called `user.css` exists in your EWItool Patch Set Library location (as set on the Patch Set Library tab), then EWItool will attempt to load it after the default style has been set.
+If a file called `user.css` (N.B. all lower case - whatever your chosen operating system) exists in your EWItool Patch Set Library location (as set on the Patch Set Library tab), then EWItool will attempt to load it after the default style has been set.
 
 To give you some idea where to start here is the default CSS build into version 2.1 of EWItool...
 
